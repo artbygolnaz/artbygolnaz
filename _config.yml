@@ -1,19 +1,13 @@
-title:              Clean Blog
-email:              your-email@example.com
-description:        A Blog Theme by Start Bootstrap
-author:             Start Bootstrap
+title:              Urban Souls Mail Club
+email:              g.torabi76@gmail.com
+description:        Urban Souls Mail Club
+author:             Artbygolnaz
 baseurl:            "/startbootstrap-clean-blog-jekyll"
-url:                "https://startbootstrap.github.io"
+url:                "https://artbygolnaz.github.io"
+theme: jekyll-theme-clean-blog
 
 # Social Profiles
-twitter_username:   SBootstrap
-github_username:    StartBootstrap
-facebook_username:  StartBootstrap
-instagram_username:  
-linkedin_username:
-
-# Add your google-analytics ID here to activate google analytics
-google_analytics:   UA-XXXXXXXXX-X # out your google-analytics code
+instagram_username:  artbygolnaz
 
 # Build settings
 markdown:           kramdown
