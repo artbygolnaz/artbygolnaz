@@ -1,0 +1,36 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Art by Golnaz'
+
+theme = "loficode"
+
+[params]
+  description = "Art by Golnaz"
+
+  [params.author]
+    name = "Golnaz"
+    image = "images/profile.jpg"
+
+  # Profile section
+  [params.profile]
+    name = "Golnaz"
+    tagline = "Your tagline here"
+    photo = "/images/profile.jpg"
+
+  # Social links - Supported platforms: github, twitter, linkedin, email, mastodon, youtube, instagram, facebook
+  [params.social]
+    #github = "madebydia"
+    #twitter = "madebydia"
+    #linkedin = "your-linkedin-username"
+    email = "g.torabi76@gmail.com"
+    #mastodon = "https://mastodon.social/@yourusername"
+    #youtube = "https://youtube.com/@yourusername"
+    instagram = "https://www.instagram.com/artby.golnaz?igsi=MTlhYmNxbmc1NG9zZw%3D%3D&utm_source=qr"
+    #facebook = "your-facebook-username"
+
+# Navigation menu
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 30
